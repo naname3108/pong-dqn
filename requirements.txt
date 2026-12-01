@@ -1,0 +1,7 @@
+gymnasium[atari]>=1.0
+ale-py>=0.9
+tensorflow>=2.16
+opencv-python-headless
+numpy
+matplotlib
+imageio
